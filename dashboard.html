@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Monitoring IoT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-logo">IoT-Management</div>
+        
+        <div class="auth-status">
+            <span id="userStatus" class="status-badge guest">Mode: Tamu (Read-Only)</span>
+            <button id="authBtn" class="btn-auth">Login</button>
+        </div>
+    </nav>
+
+    <header id="header" class="hero-header">
+        <h1>Dashboard Utama Sistem IoT</h1>
+        <div class="header-menu">
+            <a href="#monitoring" class="menu-item">📊 Monitoring Sensor</a>
+            <a href="#control" class="menu-item">⚙️ Kontrol Aktuator</a>
+            <a href="#log" class="menu-item">📜 Log Aktivitas</a>
+            <a href="#footer-section" class="menu-item">👤 Profil & Komentar</a>
+        </div>
+    </header>
+
+    <main class="main-container">
+
+        <section id="monitoring" class="dashboard-section">
+            <h2 class="section-title">Monitoring Parameter Sensor</h2>
+            <div class="grid-3">
+                <div class="card sensor-card">
+                    <h3>Suhu Lingkungan</h3>
+                    <div class="sensor-value"><span id="valSuhu">27.5</span> °C</div>
+                    <p class="sensor-status">Status: Normal</p>
+                </div>
+                <div class="card sensor-card">
+                    <h3>Kelembaban Udara</h3>
+                    <div class="sensor-value"><span id="valKelembaban">65</span> %</div>
+                    <p class="sensor-status">Status: Optimal</p>
+                </div>
+                <div class="card sensor-card">
+                    <h3>Intensitas Cahaya</h3>
+                    <div class="sensor-value"><span id="valCahaya">450</span> Lux</div>
+                    <p class="sensor-status">Status: Terang</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="control" class="dashboard-section">
+            <h2 class="section-title">Kontrol Aktuator</h2>
+            <p class="warning-text" id="lockMessage">⚠️ Fitur Terkunci: Anda harus login untuk mengendalikan sistem aktuator.</p>
+            <div class="grid-3">
+                <div class="card actuator-card">
+                    <h3>Lampu Utama</h3>
+                    <button class="btn-actuator" data-device="Lampu Utama" disabled>Nyalakan</button>
+                </div>
+                <div class="card actuator-card">
+                    <h3>Kipas Pendingin</h3>
+                    <button class="btn-actuator" data-device="Kipas Pendingin" disabled>Nyalakan</button>
+                </div>
+                <div class="card actuator-card">
+                    <h3>Pompa Air</h3>
+                    <button class="btn-actuator" data-device="Pompa Air" disabled>Nyalakan</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="log" class="dashboard-section">
+            <h2 class="section-title">Log Aktivitas Sistem</h2>
+            <div class="card log-card">
+                <ul id="logList">
+                    <li><span class="log-time">[09:00:12]</span> Sistem monitoring berhasil diinisialisasi.</li>
+                    <li><span class="log-time">[09:02:45]</span> Sensor memperbarui data secara berkala.</li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="footer-section" class="footer-dashboard">
+        <div class="footer-grid">
+            
+            <div class="footer-info">
+                <h3>Tentang Pengembang</h3>
+                <p class="profile-name">Lambayu Januar Subekti</p>
+                <p class="profile-name">NPM : 24410300649</p>
+                <p>Contact Person : <span class="contact-number">089669411398</span></p>
+                <p class="lab-text">Laboratorium Teknik Elektro</p>
+                <p class="lab-text">Universitas Wijayakusuma Purwokerto | Praktikum 2026</p>
+
+            </div>
+
+            <div class="footer-comment-box">
+                <h3>Kolom Komentar</h3>
+                <form id="commentForm">
+                    <input type="text" id="commentUser" placeholder="Nama Akun / User" required autocomplete="off">
+                    <textarea id="commentText" rows="2" placeholder="Tulis komentar..." required></textarea>
+                    <button type="submit" class="btn-comment">Kirim</button>
+                </form>
+                
+                <div class="mini-comment-list">
+                    <ul id="commentList">
+                        <li><strong>Sistem:</strong> Selamat datang di kolom diskusi praktikum.</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Lambayu Januar Subekti. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

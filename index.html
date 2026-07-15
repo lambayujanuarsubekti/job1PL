@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Sistem - Praktikum IoT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+
+    <div class="login-container">
+        <div class="login-header">
+            <h2>Halaman Login</h2>
+            <p>PANEL ADMINISTRATOR</p>
+        </div>
+
+        <form id="loginForm" action="#" method="POST">
+            <div class="input-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" value="ADMIN" required autocomplete="off">
+            </div>
+
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" value="ADMIN" required>
+            </div>
+
+            <div class="utilities">
+                <label class="remember-me">
+                    <input type="checkbox" name="remember" checked> Ingat saya
+                </label>
+                <a href="dashboard.html" class="forgot-password">Masuk sebagai Tamu &rarr;</a>
+            </div>
+
+            <button type="submit" class="btn-login">Log In</button>
+        </form>
+
+        <div class="login-footer-text">
+            Sistem Informasi Praktikum &copy; 2026
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
